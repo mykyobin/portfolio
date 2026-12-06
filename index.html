@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>금교빈 포트폴리오 · AI·백엔드</title>
+<style>
+:root{--ink:#101828;--sub:#475467;--line:#e4e7ec;--bg:#f8fafc;--navy:#0b1f4d;--acc:#1d4ed8;--accbg:#eff4ff;--teal:#0f766e;--tealbg:#ecfdf5;--warn:#92400e;--warnbg:#fffbeb;--warnln:#f5d78e}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;color:var(--ink);line-height:1.65;font-size:16px;background:#fff;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+small{color:var(--sub);font-size:.82em}
+code{background:#f2f4f7;padding:1px 5px;border-radius:4px;font-size:.9em}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:99px;margin-right:4px;white-space:nowrap;vertical-align:1px}
+.t-me{background:var(--accbg);color:var(--acc)}.t-ai{background:#f2f4f7;color:#344054}.t-team{background:var(--tealbg);color:var(--teal)}
+.no{display:inline-block;font-size:.78rem;color:var(--acc);background:var(--accbg);border-radius:6px;padding:2px 8px;margin-right:8px;font-weight:700;vertical-align:2px}
+.lead{color:var(--sub);margin:.6rem 0 1rem}
+.r{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.rl{font-weight:700;color:var(--navy);font-size:.92rem}
+.rb{font-size:.96rem}
+.limit{margin:14px 0 6px;background:var(--warnbg);border:1px solid var(--warnln);color:#5b3410;border-radius:10px;padding:10px 14px;font-size:.94rem}
+.limit b:first-child{color:var(--warn);margin-right:6px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;font-size:.88rem;color:var(--sub)}
+.roles>div{background:var(--bg);border-radius:10px;padding:10px 12px}
+.chart{margin:10px 0 6px;padding:12px 14px;background:var(--bg);border-radius:12px}
+.crow{display:grid;grid-template-columns:92px 1fr 88px;gap:10px;align-items:center;margin:6px 0;font-size:.88rem}
+.cl{font-weight:600;line-height:1.3}.cv{font-weight:700;text-align:right;font-size:.9rem}
+.ct{position:relative;height:22px;background:#e9edf3;border-radius:6px}
+.bar{position:absolute;top:3px;height:16px;border-radius:5px}
+.b1{background:#98a2b3}.b2{background:var(--acc)}
+.tg{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed #dc2626}
+.axis{display:flex;justify-content:space-between;margin:2px 0 0 102px;margin-right:98px;font-size:.74rem;color:var(--sub)}
+figcaption{font-size:.8rem;color:var(--sub);margin-top:8px}
+.tgk{display:inline-block;width:0;height:11px;border-left:2px dashed #dc2626;vertical-align:-1px}
+.fix{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.fx{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.9rem;display:flex;flex-direction:column}
+.fh{background:var(--navy);color:#fff;padding:7px 12px;font-weight:700;font-size:.9rem}
+.fb{padding:10px 12px;flex:1}.fb s{color:#b42318;text-decoration-thickness:1.5px}
+.fa{padding:10px 12px;background:var(--tealbg);color:#064e3b;font-weight:600;border-top:1px solid #c6f0dc}
+.layers{display:grid;gap:8px;margin:10px 0}
+.ly{border-left:4px solid var(--acc);background:var(--accbg);padding:9px 14px;border-radius:0 10px 10px 0;font-size:.93rem}
+.ly b{display:block;color:var(--navy);margin-bottom:2px}
+.ul{padding-left:1.1em;margin:.6rem 0}.ul li{margin:.45em 0;font-size:.96rem}.ul.s li{font-size:.9rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:10px 0}
+h4{font-size:.95rem;margin-bottom:4px;color:var(--navy)}
+h3{font-size:1.28rem;color:var(--navy)}
+table.ov{width:100%;border-collapse:collapse;font-size:.88rem}
+.ov th{background:var(--navy);color:#fff;text-align:left;padding:8px 10px;font-weight:600;font-size:.82rem}
+.ov td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ov td:first-child{font-weight:700;color:var(--navy)}
+.ov td:first-child small{font-weight:400}
+@media(max-width:700px){
+ .r{grid-template-columns:1fr;gap:2px}.roles,.two,.fix{grid-template-columns:1fr}
+ .crow{grid-template-columns:1fr 78px;}.crow .cl{grid-column:1/3}.crow .ct{grid-column:1}
+ .axis{margin:2px 90px 0 0}
+ .ovwrap{overflow-x:auto}table.ov{min-width:640px}
+}
+
+.next{margin:12px 0 4px;font-size:.92rem;color:var(--sub);border-left:3px solid #cfd6e4;padding:2px 0 2px 12px}.next b{color:var(--navy);margin-right:6px}
+
+.arch{display:grid;gap:10px;margin:10px 0}
+.ab{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.ab.now{border-color:#9db8ff;background:var(--accbg)}
+.at{font-weight:700;font-size:.88rem;color:var(--navy);margin-bottom:6px}
+.af{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.88rem}
+.af span{background:#fff;border:1px solid #cfd6e4;border-radius:8px;padding:4px 10px;text-align:center}
+.af span.w{background:#fff;border-color:#9db8ff}.af i{font-style:normal;color:var(--sub)}
+.an{font-size:.82rem;color:var(--sub);margin-top:6px}
+.src{font-size:.82rem;color:var(--sub);margin-top:8px}.src code{font-size:.95em}
+.src a{color:var(--acc)}
+.ovcards{display:none}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 4px}
+.sum a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.sum a:hover{border-color:var(--acc)}
+.sum b{display:block;color:var(--navy);margin-bottom:4px}.sum span{font-size:.9rem;color:var(--sub)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:.88rem;color:#bcd0ff}
+@media(max-width:700px){.sum{grid-template-columns:1fr}.ovwrap{display:none}.ovcards{display:grid;gap:10px}
+.oc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.9rem}.oc b{color:var(--navy);font-size:1rem}
+.oc div{margin-top:4px}.oc em{font-style:normal;color:var(--sub);font-size:.8rem;margin-right:6px}}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header.hero{background:linear-gradient(135deg,#0b1f4d,#16327a);color:#fff;padding:56px 0 44px}
+.hero h1{font-size:2.4rem;letter-spacing:-.02em}
+.hero .role{color:#bcd0ff;font-weight:600;margin:6px 0 14px}
+.hero .one{font-size:1.25rem;font-weight:700;margin:6px 0 18px;max-width:640px}
+.badge{display:inline-block;background:#fff;color:#0b1f4d;font-weight:700;font-size:.9rem;border-radius:10px;padding:8px 14px}
+.badge small{color:#475467;display:block;font-weight:500}
+.links{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.links a{color:#fff;border:1px solid #6b8cd9;border-radius:99px;padding:6px 16px;text-decoration:none;font-weight:600;font-size:.93rem}
+.disc{margin-top:22px;max-width:660px;color:#d6e2ff;font-size:.95rem;border-left:3px solid #6b8cd9;padding-left:12px}
+nav{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:5;backdrop-filter:blur(6px)}
+nav .wrap{display:flex;gap:4px 16px;overflow-x:auto;padding:10px 20px;white-space:nowrap;font-size:.88rem}
+nav a{color:var(--sub);text-decoration:none;font-weight:600}nav a:hover{color:var(--acc)}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section>.wrap>h2{font-size:1.6rem;margin-bottom:6px;color:var(--navy)}
+footer{padding:34px 0;color:var(--sub);font-size:.88rem}
+@media(max-width:700px){.hero h1{font-size:1.9rem}.hero{padding:40px 0 32px}section{padding:32px 0}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="role">AI · 백엔드 개발자 지원 · SSAFY 16기 Python 트랙</div>
+<h1>금교빈</h1>
+<div class="one">AI가 만든 결과를 직접 검증하고 책임지는 개발자가 되려고 합니다.</div>
+<div class="badge">2026 금융 AI Challenge 우수상<small>팀 “금나와라 뚝딱” · 주최 금융보안원 · 수여 신한은행 은행장</small></div>
+<div class="disc">먼저 밝힙니다. 아래 프로젝트의 구현은 대부분 AI 코딩 도구(Claude Code)가 했습니다. 제 몫은 <b>기획·판단·검증 기준</b>이고, 사례마다 “제가 한 일 / AI·팀이 한 일 / 한계”를 나눠 적었습니다.</div>
+<div class="facts"><span>한국공학대학교 신소재공학과 졸업</span><span>SSAFY 16기 Python 트랙</span><span>ADsP(2026.03)</span></div>
+<div class="links"><a href="https://github.com/mykyobin">GitHub</a><a href="mailto:mykyobin123@gmail.com">mykyobin123@gmail.com</a></div>
+</div></header>
+<nav><div class="wrap"><a href="#ov">한눈에</a><a href="#c1">측정 후 구조 변경</a><a href="#c2">규칙 구조 변경</a><a href="#c3">세 겹 방어</a><a href="#c4">몬딱가게</a><a href="#c5">StarTrace</a><a href="#ai">AI 도구 활용</a></div></nav>
+<section id="sum" style="padding:30px 0"><div class="wrap"><div class="sum">
+<a href="#c1"><b>측정이 먼저</b><span>지연 원인을 재고, 직접 만든 코드 모듈 9개를 지우고 구조를 바꿨습니다. 목표 1초는 미달(약 2~4초).</span></a>
+<a href="#c2"><b>모델이 못 하는 건 시키지 않기</b><span>녹취 78통을 분석해 횟수 세기 같은 규칙을 모델이 지킬 수 있는 구조로 바꿨습니다.</span></a>
+<a href="#c3"><b>통제 가능한 AI</b><span>실제 정보가 나가지 않게 세 겹으로 막고, 통화 중 필터가 없다는 한계도 적었습니다.</span></a>
+</div></div></section>
+<section id="ov"><div class="wrap"><h2>프로젝트 한눈에 보기</h2><p class="lead">AI 파트는 팀 저장소의 <code>ai/</code> 폴더와 <code>AI_README.md</code>에서 볼 수 있습니다.</p><div class="ovwrap"><table class="ov"><tr><th>프로젝트</th><th>기간·인원</th><th>제 역할</th><th>기술</th><th>결과</th></tr><tr><td>피싱콜<br><small>AI 보이스피싱 대응 훈련</small></td><td>2026.08.27~10.08<br>4인</td><td>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</td><td>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></td><td>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</td></tr><tr><td>몬딱가게<br><small>소상공인 매출 진단</small></td><td>2026.11.16~11.20<br>3인</td><td>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</td><td>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></td><td>제출 완료, <b>입상 못 함</b></td></tr><tr><td>StarTrace<br><small>근거 기반 답변 별지도</small></td><td>3일, 1인<br>SSAFY 과제</td><td>기획, 답변 원칙.<br>구현은 AI 코딩 도구</td><td>Python, FastAPI<br><small>구현: AI 코딩 도구</small></td><td>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</td></tr></table></div><div class="ovcards"><div class="oc"><b>피싱콜<br><small>AI 보이스피싱 대응 훈련</small></b><div><em>기간·인원</em>2026.08.27~10.08<br>4인</div><div><em>제 역할</em>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</div><div><em>기술</em>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</div></div><div class="oc"><b>몬딱가게<br><small>소상공인 매출 진단</small></b><div><em>기간·인원</em>2026.11.16~11.20<br>3인</div><div><em>제 역할</em>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</div><div><em>기술</em>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>제출 완료, <b>입상 못 함</b></div></div><div class="oc"><b>StarTrace<br><small>근거 기반 답변 별지도</small></b><div><em>기간·인원</em>3일, 1인<br>SSAFY 과제</div><div><em>제 역할</em>기획, 답변 원칙.<br>구현은 AI 코딩 도구</div><div><em>기술</em>Python, FastAPI<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</div></div></div></div></section>
+<section id="c1"><div class="wrap">
+<h3><span class="no">사례 1</span> 튜닝 전에 측정하고, 내가 만든 코드를 지운 결정</h3>
+<p class="lead">AI가 보이스피싱범을 연기하는 전화가 느리고 어색했습니다. 코드를 고치기 전에 어디서 느린지부터 쟀습니다.</p>
+<div class="r"><div class="rl">문제</div><div class="rb">응답이 느리고 AI와 대화하는 느낌이 강했습니다. 응답 간격 목표는 처음 0.7초로 잡았다가, 너무 빠르면 사용자가 당황할 수 있다고 보고 1초로 조정했습니다.</div></div>
+<div class="r"><div class="rl">근거</div><div class="rb">모델별로 실제 호출을 측정했습니다. 응답한 모델은 하나뿐이었고 첫 응답이 1.9~15.7초였습니다. 나머지는 503, 타임아웃, 404였습니다. 추론을 끄거나 프롬프트를 1/10로 줄여도 같았습니다. 그래서 병목은 코드가 아니라 모델 엔드포인트 대기열이라고 판단했습니다.</div></div>
+<figure class="chart" aria-label="응답 지연 측정값과 목표">
+<div class="crow"><div class="cl">이전 구조<br><small>모델 첫 응답</small></div>
+ <div class="ct"><i class="bar b1" style="left:11.9%;width:86.2%"></i><i class="tg" style="left:6.2%"></i></div>
+ <div class="cv">1.9~15.7초</div></div>
+<div class="crow"><div class="cl">최종 구조<br><small>통화 응답 지연</small></div>
+ <div class="ct"><i class="bar b2" style="left:12.5%;width:12.5%"></i><i class="tg" style="left:6.2%"></i></div>
+ <div class="cv">약 2~4초</div></div>
+<div class="axis"><span>0초</span><span>4</span><span>8</span><span>12</span><span>16초</span></div>
+<figcaption><i class="tgk"></i> 점선은 목표 1초. 최종 값도 목표에 닿지 못했습니다. 두 값은 구조와 측정 대상이 달라 "몇 초 단축"으로 계산하지 않습니다.</figcaption></figure>
+<div class="r"><div class="rl">선택지</div><div class="rb">① 기존 파이프라인 손보기 ② 준비해 둔 대사를 재생하고 대본 밖만 LLM이 답하기 ③ 음성-음성 실시간 모델 ④ 매니지드 음성 에이전트</div></div>
+<div class="r"><div class="rl">결정</div><div class="rb">튜닝 대신 구조를 바꿨습니다. 직접 만든 음성 파이프라인(모듈 9개, 의존성 4개)을 지우고 매니지드 에이전트로 옮겼습니다. 통화마다 LLM이 시나리오를 새로 쓰는 기능도 지웠습니다. 전화가 울리기 전 LLM 왕복이 최대 6회였고, 사람이 검토하지 않은 대사가 통화에 나갔기 때문입니다. 대신 사람이 쓴 시나리오 5편과 금지어 테스트를 두었습니다.</div></div>
+<div class="r"><div class="rl">결과</div><div class="rb">응답 지연은 최종 약 2~4초입니다. 시나리오를 고쳐도 에이전트를 다시 설정하지 않고 배포만으로 반영되는 구조(공통 규칙 / 통화별 시나리오 두 층)가 되었습니다.</div></div>
+<div class="arch">
+<div class="ab"><div class="at">이전: 직접 만든 파이프라인</div><div class="af"><span>전화</span><i>→</i><span>음성 인식</span><i>→</i><span>LLM</span><i>→</i><span>음성 합성</span></div><div class="an">모듈 9개·의존성 4개 → 삭제</div></div>
+<div class="ab now"><div class="at">이후: 매니지드 음성 에이전트</div><div class="af"><span class="w">공통 규칙<br><small>에이전트에 고정</small></span><i>+</i><span class="w">통화별 시나리오<br><small>통화마다 전달, 4,000자 한도</small></span></div><div class="an">OpenAI Realtime + Cartesia 한국어 TTS</div></div>
+</div>
+<div class="limit"><b>한계</b> 목표 1초에는 <b>미달</b>했습니다. 실시간 모델과 외부 음성 합성(TTS) 구조에서는 약 2.5초가 바닥이라는 것까지 확인했습니다.</div>
+<div class="src">근거 위치 · <code>docs/latency.md</code> · <code>ai/managed_agent.py</code> · AI 파트 의사결정 기록 3.0~3.3</div>
+<div class="roles"><div><span class="tag t-me">제가 한 일</span> 측정 설계, 선택지 비교, 삭제 결정, 시나리오 5편의 방향. 근거는 AI 파트 의사결정 기록 3.0~3.3.</div>
+<div><span class="tag t-ai">AI·팀이 한 일</span> 코드 작성과 삭제는 AI 코딩 도구(Claude Code). 백엔드 팀원이 이 모듈을 가져다 썼습니다.</div></div>
+</div></section>
+<section id="c2"><div class="wrap">
+<h3><span class="no">사례 2</span> 모델이 못 하는 일은 시키지 않고, 규칙 구조를 바꾼 결정</h3>
+<p class="lead">테스트 통화 녹취를 들으며 모델이 지키지 못하는 규칙을 찾아, 모델이 지킬 수 있는 규칙으로 바꿨습니다.</p>
+<div class="fix">
+<div class="fx"><div class="fh">거절 횟수 세기</div>
+ <div class="fb"><s>"거절이 3번 쌓이면 경고"</s><br>6번 거절해도 경고하지 않았습니다. 모델은 대화 중 횟수를 세지 못했습니다.</div>
+ <div class="fa">→ "거절하면 바로 포기 경고, 또 거절하면 종료". 직전 차례만 보면 되는 규칙으로 변경</div></div>
+<div class="fx"><div class="fh">마지막 경고가 안 들림</div>
+ <div class="fb">녹음을 0.5초 단위로 보니 종료 직전이 무음이었습니다. 종료 도구와 같은 차례의 말은 재생 전에 끊기는 플랫폼 동작이었고, "말하고 다음 차례에 끊어라"는 지시도 지켜지지 않았습니다.</div>
+ <div class="fa">→ 꼭 들려야 할 경고를 첫 "끊을게요"로 앞당기고, 끝낼 때는 말없이 끊게 변경</div></div>
+<div class="fx"><div class="fh">예상 밖 대답</div>
+ <div class="fb">상대가 "결제했어요"처럼 시나리오 전제와 다르게 답하면 AI가 스스로 사기를 그만뒀습니다(한 사례는 42초 만에 종료).</div>
+ <div class="fa">→ 예/아니요로 갈리는 질문은 양쪽 대답이 모두 목표로 이어지게 시나리오 수정</div></div>
+</div>
+<div class="r"><div class="rl">시험 방식</div><div class="rb">한 통씩 고치면 개선인지 우연인지 알 수 없어서, 규칙을 고정하고 같은 순서(무음 → “네” → 거절 두 번 → “끊을게요” 두 번)로 여러 통을 거는 방식으로 바꿨습니다.</div></div>
+<div class="r"><div class="rl">재료</div><div class="rb">30초 이상 테스트 통화 녹취 78통(2026-10-03~10-07)을 시나리오별로 분석했습니다.</div></div>
+<div class="next"><b>다음에 개선할 점</b> 녹취 78통은 팀원·테스터 통화라 실사용자 기준의 평가는 하지 못했습니다. 다음에는 같은 순서의 통화로 규칙 변경 전후를 수치로 비교하겠습니다.</div>
+<div class="src">근거 위치 · AI 파트 의사결정 기록 3.4·3.7 · 시나리오 <code>ai/scenarios/library.py</code> (실제 통화 녹음은 개인정보라 공개하지 않습니다)</div>
+<div class="roles"><div><span class="tag t-me">제가 한 일</span> 녹취 분석과 문제 분류, 규칙 구조를 바꾸는 판단, 시험 방식 설계.</div>
+<div><span class="tag t-ai">AI·팀이 한 일</span> 시나리오·규칙 문장 작성과 수정은 AI 코딩 도구. 통화 플랫폼 동작은 녹음으로 확인했습니다.</div></div>
+</div></section>
+<section id="c3"><div class="wrap">
+<h3><span class="no">사례 3</span> 실제 정보가 통화에 나가지 않도록 세 겹으로 막은 설계</h3>
+<p class="lead">전화에서는 한 번 나간 말을 되돌릴 수 없고, 프롬프트는 부탁일 뿐 보장이 아닙니다. 그래서 한 겹에 기대지 않았습니다.</p>
+<div class="layers">
+<div class="ly"><b>1겹 · 지시문</b>실제 기관 사칭, 실제 번호·URL, 훈련임을 드러내는 말을 금지. 다른 사람이 받으면 "잘못 걸었습니다"만 하고, 위급하다고 하면 즉시 역할을 멈춤</div>
+<div class="ly"><b>2겹 · 자동 테스트</b>시나리오 문장에 실제 기관명, 6자리 이상 숫자, URL, 메타 단어가 있으면 테스트가 실패하도록 검사</div>
+<div class="ly"><b>3겹 · 통화 후 감사</b>AI가 실제로 한 말 전체를 같은 기준으로 다시 검사</div>
+</div>
+<div class="r"><div class="rl">함께 정한 것</div><div class="rb">조사 자료는 실제 기관명이 많아 안전 규칙과 충돌하고 지연이 생겨 프롬프트·RAG에 넣지 않았습니다. 실제 공황 위험이 있는 납치 시나리오는 제외했습니다. 시나리오 2개는 피해 통계(카드 배송 사칭 신고 급증 등)를 근거로 교체했습니다.</div></div>
+<div class="next"><b>다음에 개선할 점</b> 통화 중 실시간 필터는 없어서 지시문과 통화 후 감사로 대신했습니다(“안전 보장”이 아닙니다). 다음에는 말이 코드를 거치는 구조를 검토하겠습니다.</div>
+<div class="src">근거 위치 · <code>ai/safety.py</code> · <code>ai/managed_agent.py</code> · 의사결정 기록 3.8</div>
+<div class="roles"><div><span class="tag t-me">제가 한 일</span> 안전 규칙의 범위, 제외할 시나리오, 예외 규칙을 정하는 판단.</div>
+<div><span class="tag t-ai">AI·팀이 한 일</span> 지시문·테스트 코드는 AI 코딩 도구가 작성. 리포트 채점 로직은 백엔드 팀원이 담당(제 성과 아님).</div></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:28px 0">
+<h3><span class="no">사례 4</span> 설정과 변경을 코드와 테스트로 관리한 방식</h3>
+<p class="lead">운영 중인 에이전트 설정이 코드와 어긋나거나 덮어써지는 일을 막는 데 신경 썼습니다.</p>
+<ul class="ul">
+<li><b>두 층 지시문</b> 공통 규칙은 코드에서 만들어 다섯 에이전트에 넣어 글자 하나까지 같게 하고, 시나리오는 통화마다 보냅니다. 콘솔에서 따로 쓰면 코드와 어긋나기 때문입니다.</li>
+<li><b>테스트로 고정</b> 통화별 지시 4,000자 한도, 금지어, 시나리오 id를 테스트가 검사합니다. 시나리오를 바꿔도 예전 id를 별칭으로 이어 지난 통화 기록이 깨지지 않게 했습니다. AI 패키지 테스트는 33개입니다(AI 코딩 도구가 작성).</li>
+<li><b>sync 권한 한정</b> 예전 코드로 sync가 돌아 지시문 3개가 덮어써진 일이 있어, sync는 AI 파트가 최신 develop에서만 실행하도록 정했습니다.</li>
+<li><b>동작 불변 확인</b> 제출 전 정리 PR은 정리 전후의 통화 지시문·에이전트 설정 해시를 비교해 동작이 바뀌지 않았음을 확인했습니다.</li>
+<li><b>백엔드로 넘긴 분석</b> 매니지드 통화 경로의 중복 발신 버그와, 불시 통화 비교 리포트가 만들어지지 않는 원인 5가지를 코드로 찾아 수정 방향 문서로 전달했습니다. 수정은 백엔드 팀원이 했습니다.</li>
+</ul>
+<div class="src">근거 위치 · <code>ai/tests</code>(테스트 33개) · 의사결정 기록 3.3·3.9·3.10</div>
+<div class="next"><b>다음에 개선할 점</b> <code>ai/</code> 패키지(파이썬 2,928줄)는 AI 코딩 도구가 작성했습니다. 다음에는 핵심 파일을 직접 읽고 설명할 수 있는 수준까지 올리겠습니다.</div>
+</div></section>
+<section id="c4"><div class="wrap">
+<h3><span class="no">사례 5</span> 팀이 정한 규칙이 화면에서 깨지지 않게 만든 판정 문장</h3>
+<p class="lead">몬딱가게(제주 AI·빅데이터 AI Agent 개발 챌린지, 3인 팀, 2026-11-16~11-20). 매출이 떨어진 사장님이 코딩 없이 "우리 가게만 떨어졌나, 동네 전체가 떨어졌나"를 혼자 확인하는 서비스입니다. 저는 서비스 기획과 화면·배포·문서를 맡았습니다.</p>
+<div class="two">
+<div><h4>팀이 정한 규칙 <span class="tag t-team">팀</span></h4>
+<ul class="ul s">
+<li>숫자는 코드가 계산하고 LLM은 문장·계획만</li>
+<li>센터 데이터 값은 외부 AI로 보내지 않음</li>
+<li>모든 출력은 반출 검사를 거침</li>
+<li>원인·점유율 단정 금지</li></ul></div>
+<div><h4>제가 정한 것 <span class="tag t-me">내 판단</span></h4>
+<ul class="ul s">
+<li>결과 맨 앞에 판정 문장. 방향까지만 말하고 줄었으면 "이유는 알 수 없어요"</li>
+<li>보고서는 PDF 대신 PNG 유지(반출 규칙이 PDF를 막음)</li>
+<li>비교 기간 3·6·12개월 선택, 동네 선택을 읍면동 43개 전체로 확장, "기타" 직접 입력 칸 삭제</li>
+<li>AI 서브에이전트가 사장님 역할로 사용 시험을 돌리고, 후기로 안내 문구 수정</li></ul></div>
+</div>
+<div class="r"><div class="rl">이유</div><div class="rb">결과가 숫자 나열이라 무엇이 문제인지 안 보였습니다. 다만 팀 규칙이 원인 단정을 금지하므로 방향까지만 말하게 했습니다. 동네 선택은 엔진이 43개를 다룰 수 있는데 화면 사전만 7개였습니다.</div></div>
+<div class="src">근거 위치 · 저장소 비공개 · 결정 기록은 보관 브랜치 <code>archive/portfolio-docs</code>의 <code>docs/01</code>, <code>docs/11</code></div>
+<div class="next"><b>다음에 개선할 점</b> 입상하지 못했고, 구현 대부분을 AI가 했으며 당시 코드 리뷰가 부족했습니다. 다음에는 AI가 짠 코드를 리뷰하고 사용 시험에 실제 사람을 넣겠습니다.</div>
+</div></section>
+<section id="c5"><div class="wrap">
+<h3><span class="no">사례 6</span> StarTrace: 근거가 없으면 모른다고 답하게 한 원칙</h3>
+<p class="lead">SSAFY 개인 과제(3일, 1인). 별을 눌러 질문하면 한국어 위키백과와 NASA 문서에서 근거를 찾아 답하는 천문학 별지도입니다.</p>
+<ul class="ul">
+<li><b>원칙</b> 답변에 실제로 인용한 근거만 제목·원문 링크로 보여 주고, 문서에 없으면 추측하지 않고 "확인되지 않습니다"라고 답하게 설계했습니다.</li>
+<li><b>검증 장치</b> LLM을 호출하지 않는 테스트 50개, 호출마다 사용량·비용을 기록.</li>
+<li><b>데이터 이용 조건</b> 사이트별로 읽고 기록했고, 저작권이 불분명한 별 사진은 저장소에서 제외했습니다.</li>
+</ul>
+<div class="src">근거 위치 · <a href="https://github.com/mykyobin/StarTrace">github.com/mykyobin/StarTrace</a> README · <code>settings.yaml</code></div>
+<div class="next"><b>다음에 개선할 점</b> 답변 품질을 정답 세트로 측정하지 않았습니다. 다음에는 질문·정답 세트로 근거 정확도를 재겠습니다.</div>
+</div></section>
+<section id="ai"><div class="wrap">
+<h3>AI 코딩 도구를 쓰는 방식과 한계</h3>
+<p class="lead">프로젝트의 구현은 대부분 Claude Code가 했습니다. 제 몫은 무엇을 맡기고 무엇을 맡기지 않을지 정하는 기준과 검증입니다.</p>
+<ul class="ul">
+<li><b>세션 인계 문서</b> 세션마다 작업 인계 문서(HANDOFF)를 남겨 다음 세션이 같은 기준으로 이어 가게 했습니다.</li>
+<li><b>계획 준수 검사</b> 수정 제안서를 만들고, 이를 검사하는 서브 에이전트를 커밋·sync·PR 전후에 돌렸습니다.</li>
+<li><b>외부 검토는 코드로 확인</b> 검토 의견을 그대로 받지 않고 코드로 하나씩 확인한 뒤 반영했습니다.</li>
+<li><b>동작 불변 확인</b> 정리 PR은 전후 지시문·설정 해시를 비교했습니다.</li>
+</ul>
+<div class="next"><b>다음에 개선할 점</b> 코드 전체를 직접 설명할 수준은 아닙니다. 다음에는 AI가 짠 코드를 이해하고 검증할 수 있는 범위부터 넓히겠습니다.</div>
+<div style="height:18px"></div>
+<h3>지금 배우는 것</h3>
+<div class="two">
+<div><h4>직접 코딩해 본 범위</h4><p>Python, Django, FastAPI(학습 중), Git. JavaScript·React는 직접 작성한 적이 없습니다.</p></div>
+<div><h4>공부 중</h4><p>SSAFY 교육과정 기본기 복습, 정보처리기사·SQLD 준비. 자격: ADsP(2026.03).</p></div>
+</div>
+</div></section>
+<footer><div class="wrap">연락 mykyobin123@gmail.com · github.com/mykyobin · 기준일 2026-12-06<br>수치는 팀 저장소 커밋·AI 파트 의사결정 기록에서 확인한 값입니다. 실제 통화 녹음과 시나리오 전문, 개인정보는 싣지 않았습니다.</div></footer>
+</body></html>
