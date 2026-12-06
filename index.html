@@ -92,24 +92,29 @@ section{padding:44px 0;border-bottom:1px solid var(--line)}
 section>.wrap>h2{font-size:1.6rem;margin-bottom:6px;color:var(--navy)}
 footer{padding:34px 0;color:var(--sub);font-size:.88rem}
 @media(max-width:700px){.hero h1{font-size:1.9rem}.hero{padding:40px 0 32px}section{padding:32px 0}}
+
+.tabs{display:flex;gap:6px;padding-top:10px;padding-bottom:0;overflow-x:auto}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:#fff;color:var(--sub);border-radius:99px;padding:5px 16px;cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ways{border:1px solid #9db8ff;background:var(--accbg);border-radius:12px;padding:12px 16px;margin:16px 0 4px;font-size:.93rem}.wg{display:grid;gap:5px;margin-top:5px}.wg em{font-style:normal;font-weight:700;color:var(--navy);margin-right:8px}
 </style></head><body>
 <header class="hero"><div class="wrap">
-<div class="role">개발자 지원 · SSAFY 16기 Python 트랙</div>
+<div class="role" id="hrole">개발자 지원 · SSAFY 16기 Python 트랙</div>
 <h1>금교빈</h1>
-<div class="one">AI가 만든 결과를 직접 검증하고 책임지는 개발자</div>
+<div class="one" id="hone">AI가 만든 결과를 직접 검증하고 책임지는 개발자</div>
 <div class="badge">2026 금융 AI Challenge 우수상<small>팀 “금나와라 뚝딱” · 주최 금융보안원 · 수여 신한은행 은행장</small></div>
 <div class="disc">먼저 밝힙니다. 아래 프로젝트의 구현은 대부분 AI 코딩 도구(Claude Code)가 했습니다. 제 몫은 <b>기획·판단·검증 기준</b>이고, 사례마다 “제가 한 일 / AI·팀이 한 일 / 다음에 개선할 점”을 나눠 적었습니다.</div>
 <div class="facts"><span>한국공학대학교 신소재공학과 졸업</span><span>SSAFY 16기 Python 트랙</span><span>ADsP(2026.03)</span></div>
 <div class="links"><a href="https://github.com/mykyobin">GitHub</a><a href="mailto:mykyobin123@gmail.com">mykyobin123@gmail.com</a></div>
 </div></header>
-<nav><div class="wrap"><a href="#ov">한눈에</a><a href="#c1">측정 후 구조 변경</a><a href="#c2">규칙 구조 변경</a><a href="#c3">세 겹 방어</a><a href="#c4">몬딱가게</a><a href="#c5">StarTrace</a><a href="#ai">AI 도구 활용</a></div></nav>
+<nav><div class="wrap tabs" id="tabs"></div><div class="wrap" id="nav"></div></nav>
 <section id="sum" style="padding:30px 0"><div class="wrap"><div class="sum">
 <a href="#c1"><b>측정이 먼저</b><span>지연 원인을 재고, 직접 만든 코드 모듈 9개를 지우고 구조를 바꿨습니다. 목표 1초는 미달(약 2~4초).</span></a>
 <a href="#c2"><b>모델이 못 하는 건 시키지 않기</b><span>녹취 78통을 분석해 횟수 세기 같은 규칙을 모델이 지킬 수 있는 구조로 바꿨습니다.</span></a>
 <a href="#c3"><b>통제 가능한 AI</b><span>실제 정보가 나가지 않게 세 겹으로 막고, 통화 중 필터가 없다는 점도 밝혔습니다.</span></a>
 </div></div></section>
-<section id="ov"><div class="wrap"><h2>프로젝트 한눈에 보기</h2><p class="lead">AI 파트는 팀 저장소의 <code>ai/</code> 폴더와 <code>AI_README.md</code>에서 볼 수 있습니다.</p><div class="ovwrap"><table class="ov"><tr><th>프로젝트</th><th>기간·인원</th><th>제 역할</th><th>기술</th><th>결과</th></tr><tr><td>피싱콜<br><small>AI 보이스피싱 대응 훈련</small><br><small><a href="https://github.com/2026-financial-ai-challenge/ai-challenge-Backend">저장소(공개) →</a></small></td><td>2026.08.27~10.08<br>4인</td><td>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</td><td>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></td><td>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</td></tr><tr><td>몬딱가게<br><small>소상공인 매출 진단</small><br><small>저장소 비공개</small></td><td>2026.11.16~11.20<br>3인</td><td>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</td><td>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></td><td>제출 완료, <b>입상 못 함</b></td></tr><tr><td>StarTrace<br><small>근거 기반 답변 별지도</small><br><small><a href="https://github.com/mykyobin/StarTrace">저장소(공개) →</a></small></td><td>3일, 1인<br>SSAFY 과제</td><td>기획, 답변 원칙.<br>구현은 AI 코딩 도구</td><td>Python, FastAPI<br><small>구현: AI 코딩 도구</small></td><td>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</td></tr></table></div><div class="ovcards"><div class="oc"><b>피싱콜<br><small>AI 보이스피싱 대응 훈련</small><br><small><a href="https://github.com/2026-financial-ai-challenge/ai-challenge-Backend">저장소(공개) →</a></small></b><div><em>기간·인원</em>2026.08.27~10.08<br>4인</div><div><em>제 역할</em>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</div><div><em>기술</em>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</div></div><div class="oc"><b>몬딱가게<br><small>소상공인 매출 진단</small><br><small>저장소 비공개</small></b><div><em>기간·인원</em>2026.11.16~11.20<br>3인</div><div><em>제 역할</em>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</div><div><em>기술</em>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>제출 완료, <b>입상 못 함</b></div></div><div class="oc"><b>StarTrace<br><small>근거 기반 답변 별지도</small><br><small><a href="https://github.com/mykyobin/StarTrace">저장소(공개) →</a></small></b><div><em>기간·인원</em>3일, 1인<br>SSAFY 과제</div><div><em>제 역할</em>기획, 답변 원칙.<br>구현은 AI 코딩 도구</div><div><em>기술</em>Python, FastAPI<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</div></div></div></div></section>
-<section id="c1"><div class="wrap">
+<section id="ov"><div class="wrap"><h2>프로젝트 한눈에 보기</h2><p class="lead">AI 파트는 팀 저장소의 <code>ai/</code> 폴더와 <code>AI_README.md</code>에서 볼 수 있습니다.</p><div class="ovwrap"><table class="ov"><tr><th>프로젝트</th><th>기간·인원</th><th>제 역할</th><th>기술</th><th>결과</th></tr><tr><td>피싱콜<br><small>AI 보이스피싱 대응 훈련</small><br><small><a href="https://github.com/2026-financial-ai-challenge/ai-challenge-Backend">저장소(공개) →</a></small></td><td>2026.08.27~10.08<br>4인</td><td>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</td><td>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></td><td>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</td></tr><tr><td>몬딱가게<br><small>소상공인 매출 진단</small><br><small>저장소 비공개</small></td><td>2026.11.16~11.20<br>3인</td><td>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</td><td>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></td><td>제출 완료, <b>입상 못 함</b></td></tr><tr><td>StarTrace<br><small>근거 기반 답변 별지도</small><br><small><a href="https://github.com/mykyobin/StarTrace">저장소(공개) →</a></small></td><td>3일, 1인<br>SSAFY 과제</td><td>기획, 답변 원칙.<br>구현은 AI 코딩 도구</td><td>Python, FastAPI<br><small>구현: AI 코딩 도구</small></td><td>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</td></tr></table></div><div class="ways" data-v="dev,finance"><b>AI에게 일을 맡기는 방식</b><div class="wg"><div><em>맡긴 것</em>코드 작성, 시나리오·규칙 문장 수정, 테스트 코드</div><div><em>제가 정한 것</em>무엇을 측정하고 무엇을 지울지, 규칙 구조, 팀 규칙이 화면에서 깨지지 않는 방식</div><div><em>직접 검증한 방법</em>지연 측정, 녹음 0.5초 단위 분석, 같은 순서로 여러 통, 외부 검토를 코드로 확인</div></div></div><div class="ways" data-v="ai"><b>AI에게 일을 맡기는 방식</b><div class="wg"><div><em>맡긴 것</em>코드 작성, 시나리오·규칙 문장 수정, 테스트 코드</div><div><em>제가 정한 것</em>무엇을 측정하고 무엇을 지울지, 규칙 구조, 팀 규칙이 화면에서 깨지지 않는 방식</div><div><em>직접 검증한 방법</em>지연 측정, 녹음 0.5초 단위 분석, 같은 순서로 여러 통, 외부 검토를 코드로 확인</div><div><em>평가의 한계</em>녹취 78통은 팀원·테스터 통화, 채점 라벨은 사람 정답과 비교하지 않음, StarTrace 품질은 정량 평가 없음</div></div></div><div class="ways" data-v="backend"><b>백엔드 관점에서 본 제 일</b><div class="wg"><div><em>한 일</em>몬딱가게 화면·배포·문서, 센터 PC 제약에 맞춘 원클릭 설치 패키지와 사용자 매뉴얼. 비교 기간 3·6·12개월 선택, 동네 선택 읍면동 43개 확장 같은 기획 결정</div><div><em>하지 않은 일</em>피싱콜의 API·DB·발신·리포트 채점 로직은 백엔드 팀원이 구현했습니다. 몬딱가게 엔진·에이전트 수정도 AI 코딩 도구가 구현했습니다</div><div><em>직접 검증한 방법</em>지연 측정, 녹음 분석, 같은 순서로 여러 통 걸기, 외부 검토를 코드로 확인</div></div></div><div class="ovcards"><div class="oc"><b>피싱콜<br><small>AI 보이스피싱 대응 훈련</small><br><small><a href="https://github.com/2026-financial-ai-challenge/ai-challenge-Backend">저장소(공개) →</a></small></b><div><em>기간·인원</em>2026.08.27~10.08<br>4인</div><div><em>제 역할</em>AI 파트 담당, 주제 제안.<br>시나리오·통화 규칙·평가 설계</div><div><em>기술</em>Python, ClawOps 매니지드 음성 에이전트, OpenAI Realtime, Cartesia TTS, pytest<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>2026 금융 AI Challenge <b>우수상</b><br>지연 약 2~4초(목표 1초 미달)</div></div><div class="oc"><b>몬딱가게<br><small>소상공인 매출 진단</small><br><small>저장소 비공개</small></b><div><em>기간·인원</em>2026.11.16~11.20<br>3인</div><div><em>제 역할</em>서비스 기획, 화면·배포·문서.<br>후반에 데이터·AI 파트 일부 수정</div><div><em>기술</em>Python, Django, SQLite, Bootstrap, Gemini API<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>제출 완료, <b>입상 못 함</b></div></div><div class="oc"><b>StarTrace<br><small>근거 기반 답변 별지도</small><br><small><a href="https://github.com/mykyobin/StarTrace">저장소(공개) →</a></small></b><div><em>기간·인원</em>3일, 1인<br>SSAFY 과제</div><div><em>제 역할</em>기획, 답변 원칙.<br>구현은 AI 코딩 도구</div><div><em>기술</em>Python, FastAPI<br><small>구현: AI 코딩 도구</small></div><div><em>결과</em>LLM 미호출 테스트 50개<br>품질 정량 평가는 없음</div></div></div></div></section>
+<div id="cases"><section id="c1"><div class="wrap">
 <h3><span class="no">사례 1</span> 튜닝 전에 측정하고, 내가 만든 코드를 지운 결정</h3>
 <p class="lead">AI가 보이스피싱범을 연기하는 전화가 느리고 어색했습니다. 코드를 고치기 전에 어디서 느린지부터 쟀습니다.</p>
 <div class="r"><div class="rl">문제</div><div class="rb">응답이 느리고 AI와 대화하는 느낌이 강했습니다. 응답 간격 목표는 처음 0.7초로 잡았다가, 너무 빠르면 사용자가 당황할 수 있다고 보고 1초로 조정했습니다.</div></div>
@@ -171,7 +176,7 @@ footer{padding:34px 0;color:var(--sub);font-size:.88rem}
 <div><span class="tag t-ai">AI·팀이 한 일</span> 지시문·테스트 코드는 AI 코딩 도구가 작성. 리포트 채점 로직은 백엔드 팀원이 담당(제 성과 아님).</div></div>
 </div></section>
 <section id="c4"><div class="wrap">
-<h3><span class="no">사례 4</span> 팀이 정한 규칙이 화면에서 깨지지 않게 만든 판정 문장</h3>
+<h3><span class="no">사례 5</span> 팀이 정한 규칙이 화면에서 깨지지 않게 만든 판정 문장</h3>
 <p class="lead">몬딱가게(제주 AI·빅데이터 AI Agent 개발 챌린지, 3인 팀, 2026-11-16~11-20). 매출이 떨어진 사장님이 코딩 없이 "우리 가게만 떨어졌나, 동네 전체가 떨어졌나"를 혼자 확인하는 서비스입니다. 저는 서비스 기획과 화면·배포·문서를 맡았습니다.</p>
 <div class="two">
 <div><h4>팀이 정한 규칙 <span class="tag t-team">팀</span></h4>
@@ -193,7 +198,7 @@ footer{padding:34px 0;color:var(--sub);font-size:.88rem}
 <div class="next"><b>다음에 개선할 점</b> 입상하지 못했고, 구현 대부분을 AI가 했으며 당시 코드 리뷰가 부족했습니다. 다음에는 AI가 짠 코드를 리뷰하고 사용 시험에 실제 사람을 넣겠습니다.</div>
 </div></section>
 <section id="c5"><div class="wrap">
-<h3><span class="no">사례 5</span> StarTrace: 근거가 없으면 모른다고 답하게 한 원칙</h3>
+<h3><span class="no">사례 6</span> StarTrace: 근거가 없으면 모른다고 답하게 한 원칙</h3>
 <p class="lead">SSAFY 개인 과제(3일, 1인). 별을 눌러 질문하면 한국어 위키백과와 NASA 문서에서 근거를 찾아 답하는 천문학 별지도입니다.</p>
 <ul class="ul">
 <li><b>원칙</b> 답변에 실제로 인용한 근거만 제목·원문 링크로 보여 주고, 문서에 없으면 추측하지 않고 "확인되지 않습니다"라고 답하게 설계했습니다.</li>
@@ -203,7 +208,7 @@ footer{padding:34px 0;color:var(--sub);font-size:.88rem}
 <div class="src">근거 위치 · <a href="https://github.com/mykyobin/StarTrace">github.com/mykyobin/StarTrace</a> README · <code>settings.yaml</code></div>
 <div class="next"><b>다음에 개선할 점</b> 답변 품질을 정답 세트로 측정하지 않았습니다. 다음에는 질문·정답 세트로 근거 정확도를 재겠습니다.</div>
 </div></section>
-<section id="ai"><div class="wrap">
+</div><section id="ai"><div class="wrap">
 <h3>AI 코딩 도구를 쓰는 방식</h3>
 <p class="lead">프로젝트의 구현은 대부분 Claude Code가 했습니다. 제 몫은 무엇을 맡기고 무엇을 맡기지 않을지 정하는 기준과 검증입니다.</p>
 <ul class="ul">
@@ -221,4 +226,35 @@ footer{padding:34px 0;color:var(--sub);font-size:.88rem}
 <p style="margin-top:8px"><b>앞으로</b> 제가 만든 코드를 이해하고 설명하며, AI에게 어떤 원리와 설계로 일을 맡겼는지 말할 수 있는 개발자가 되려고 합니다.</p>
 </div></section>
 <footer><div class="wrap">연락 mykyobin123@gmail.com · github.com/mykyobin · mykyobin.github.io/portfolio · 기준일 2026-12-06<br>수치는 팀 저장소 커밋·AI 파트 의사결정 기록에서 확인한 값입니다. 실제 통화 녹음과 시나리오 전문, 개인정보는 싣지 않았습니다.</div></footer>
-</body></html>
+
+<script>
+(function(){
+var ONE="AI가 만든 결과를 직접 검증하고 책임지는 개발자";
+var V={
+ dev:{tab:"개발자",role:"개발자 지원 · SSAFY 16기 Python 트랙",one:ONE,order:["c1","c2","c4","c5"]},
+ ai:{tab:"AI",role:"AI 개발자 지원 · SSAFY 16기 Python 트랙",one:ONE,order:["c1","c2","c3","c5","c4"]},
+ backend:{tab:"백엔드",role:"백엔드 개발자 지원 · SSAFY 16기 Python 트랙",one:ONE,order:["c4","c1","c2","c5"]},
+ finance:{tab:"금융",role:"금융 AI·백엔드 개발자 지원 · SSAFY 16기 Python 트랙",one:"금융 서비스의 AI를 통제 가능하게 만드는 판단과 검증",order:["c3","c1","c2","c4","c5"]}
+};
+var NAME={c1:"측정 후 구조 변경",c2:"규칙 구조 변경",c3:"세 겹 방어",c4:"몬딱가게",c5:"StarTrace"};
+var KEYS=["dev","ai","backend","finance"];
+var tabs=document.getElementById("tabs"),nav=document.getElementById("nav"),cases=document.getElementById("cases");
+KEYS.forEach(function(k){var a=document.createElement("button");a.type="button";a.textContent=V[k].tab;a.dataset.k=k;a.onclick=function(){show(k,true)};tabs.appendChild(a)});
+function show(k,push){
+ if(!V[k])k="dev";var v=V[k];
+ document.getElementById("hrole").textContent=v.role;document.getElementById("hone").textContent=v.one;
+ Array.prototype.forEach.call(tabs.children,function(b){b.className=b.dataset.k===k?"on":""});
+ Array.prototype.forEach.call(cases.children,function(s){s.style.display="none"});
+ var n=0,links='<a href="#ov">한눈에</a>';
+ v.order.forEach(function(id){var s=document.getElementById(id);s.style.display="";cases.appendChild(s);
+  var no=s.querySelector(".no");if(no){n++;no.textContent="사례 "+n}
+  links+='<a href="#'+id+'">'+NAME[id]+'</a>'});
+ links+='<a href="#ai">AI 도구 활용</a>';nav.innerHTML=links;
+ Array.prototype.forEach.call(document.querySelectorAll(".sum a"),function(a){var t=document.getElementById(a.getAttribute("href").slice(1));a.style.display=(v.order.indexOf(t.id)<0)?"none":""});
+ Array.prototype.forEach.call(document.querySelectorAll(".ways"),function(w){w.style.display=(w.dataset.v.split(",").indexOf(k)<0)?"none":""});
+ if(push){try{history.replaceState(null,"",k==="dev"?location.pathname:"?v="+k)}catch(e){}}
+}
+var q=(location.search.match(/[?&]v=(\w+)/)||[])[1];
+show(q,false);
+})();
+</script></body></html>
